@@ -1,0 +1,9 @@
+services:
+  simulador_openmp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/home
+    ports:
+      - "8501:8501"
